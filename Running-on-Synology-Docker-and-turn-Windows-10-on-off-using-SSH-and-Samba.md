@@ -85,8 +85,8 @@ On Homebridge:
 
 You can customize your command. Check out https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/shutdown
 
-N.B. if your shutdown command shuts down the PC too quickly, this can cause the plugin to hang as the terminal command is unable to close cleanly. In order to resolve this, you can use /t 2, to enforce a 2 second delay before the shutdown initiates, allowing the command to complete.
+N.B. if your shutdown command shuts down the PC too quickly, this can cause the plugin to hang as the terminal command is unable to close cleanly. In order to resolve this, you can use `/t 2`, to enforce a two-second delay before the shutdown initiates, allowing the command to complete.
 
-If you are looking to suspend your PC instead of shut it down, use PSShutdown, which is part of PSTools: https://docs.microsoft.com/en-us/sysinternals/downloads/psshutdown. Run the command interactively as the user to accept the EULA before trying to run it over SSH. The following example will suspend the PC after a two second timeout (to resolve the issue highlighted above):
+If you are looking to suspend your PC instead of shutting it down, use PSShutdown, which is part of PSTools: https://docs.microsoft.com/en-us/sysinternals/downloads/psshutdown. Run the command interactively as the user to accept the EULA before trying to run it over SSH. The following example will suspend the PC after a two-second timeout (to resolve the issue highlighted above):
 
-ssh -o StrictHostKeyChecking=no -i /homebridge/id_rsa username@remote_Address "C:\Data\PSTools\psshutdown -d -t 2"
+`ssh -o StrictHostKeyChecking=no -i /homebridge/id_rsa username@remote_Address "C:\Data\PSTools\psshutdown -d -t 2"`
