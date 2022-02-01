@@ -2,8 +2,11 @@
 
 ## Errors
 
-<a id="hwol-4001"></a>
-### HWOL-4001 - An error occured while trying to start, wake or shut down the device
+### HWOL-4001
+
+```
+An error occured while trying to start, wake or shut down the device
+```
 
 
 This family of errors are thrown when a command failed to either start, wake or shut a device down. As homebridge-wol simply runs the provided command in the default shell of the system, this error has nothing to do with the operation of homebridge-wol itself.
