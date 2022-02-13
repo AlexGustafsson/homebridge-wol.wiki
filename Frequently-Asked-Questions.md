@@ -22,15 +22,15 @@ If you don't know what to make of the error, try to search for some keywords onl
 #### Example logs
 
 ```
-[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occured while trying to start the device
+[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occurred while trying to start the device. This is most likely not an issue with homebridge-wol itself. For more information see https://github.com/AlexGustafsson/homebridge-wol/wiki/Frequently-Asked-Questions#hwol-4001
 ```
 
 ```
-[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occured while trying to wake the device. This is most likely not an issue with homebridge-wol itself. For more information see https://github.com/AlexGustafsson/homebridge-wol/wiki/Frequently-Asked-Questions#hwol-4001
+[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occurred while trying to wake the device. This is most likely not an issue with homebridge-wol itself. For more information see https://github.com/AlexGustafsson/homebridge-wol/wiki/Frequently-Asked-Questions#hwol-4001
 ```
 
 ```
-[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occured while trying to shut down the device. This is most likely not an issue with homebridge-wol itself. For more information see https://github.com/AlexGustafsson/homebridge-wol/wiki/Frequently-Asked-Questions#hwol-4001
+[1/29/2022, 9:18:00 PM] [Basement PC] [NetworkDevice] HWOL-4001 An error occurred while trying to shut down the device. This is most likely not an issue with homebridge-wol itself. For more information see https://github.com/AlexGustafsson/homebridge-wol/wiki/Frequently-Asked-Questions#hwol-4001
 [1/29/2022, 9:18:00 PM] [PC] [NetworkDevice] Error: Command failed: ssh -o StrictHostKeyChecking=no -i /homebridge/id_rsa user@192.168.0.187 shutdown /s
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @ WARNING: UNPROTECTED PRIVATE KEY FILE! @
